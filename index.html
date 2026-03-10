@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Neelima | Portfolio</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(135deg,#6a11cb,#2575fc);
+color:white;
+}
+
+/* Navbar */
+
+header{
+background:rgba(0,0,0,0.3);
+padding:15px 10%;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:20px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+transition:0.3s;
+}
+
+nav ul li a:hover{
+color:#ffd369;
+}
+
+.logo{
+font-size:26px;
+color:#ffd369;
+}
+
+/* Hero Section */
+
+.hero{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:80px 10%;
+flex-wrap:wrap;
+}
+
+.hero-text h1{
+font-size:45px;
+}
+
+.hero-text span{
+color:#ffd369;
+}
+
+.hero-text p{
+margin:15px 0;
+font-size:18px;
+}
+
+button{
+padding:12px 25px;
+border:none;
+background:#ffd369;
+color:black;
+font-weight:bold;
+border-radius:25px;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+background:white;
+transform:scale(1.1);
+}
+
+.hero-img img{
+width:260px;
+border-radius:50%;
+border:6px solid white;
+}
+
+/* About */
+
+#about{
+padding:60px 10%;
+text-align:center;
+background:white;
+color:#333;
+}
+
+#about h2{
+margin-bottom:15px;
+font-size:32px;
+}
+
+/* Projects */
+
+#projects{
+padding:60px 10%;
+text-align:center;
+}
+
+.project-container{
+display:flex;
+justify-content:center;
+gap:25px;
+margin-top:30px;
+flex-wrap:wrap;
+}
+
+.card{
+background:white;
+color:#333;
+padding:25px;
+border-radius:15px;
+width:220px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 10px 20px rgba(0,0,0,0.3);
+}
+
+/* Contact */
+
+#contact{
+padding:60px 10%;
+text-align:center;
+background:#111;
+}
+
+/* Footer */
+
+footer{
+text-align:center;
+padding:20px;
+background:black;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<nav>
+<h2 class="logo">Neelima</h2>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+</header>
+
+<section id="home" class="hero">
+
+<div class="hero-text">
+<h1>Hello, I'm <span>Neelima</span></h1>
+<p>Creative Web Developer & Designer</p>
+
+<button onclick="showMessage()">Say Hello</button>
+</div>
+
+<div class="hero-img">
+<img src="c:\Users\91824\Downloads\WhatsApp Image 2026-03-10 at 6.48.53 PM (1).jpeg">
+</div>
+
+</section>
+
+<section id="about">
+
+<h2>About Me</h2>
+
+<p>
+I am Neelima, a passionate web developer who enjoys creating modern
+and colorful websites using HTML, CSS and JavaScript.
+</p>
+
+</section>
+
+<section id="projects">
+
+<h2>My Projects</h2>
+
+<div class="project-container">
+
+<div class="card">
+<h3>Portfolio Website</h3>
+<p>Responsive portfolio using HTML, CSS and JavaScript.</p>
+</div>
+
+<div class="card">
+<h3>Landing Page</h3>
+<p>Modern landing page design with animations.</p>
+</div>
+
+<div class="card">
+<h3>Todo App</h3>
+<p>JavaScript task manager application.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2>Contact Me</h2>
+<p>Email: neelima@email.com</p>
+<p>number: </p>
+
+</section>
+
+<footer>
+<p>© 2026 Neelima Portfolio</p>
+</footer>
+
+<script>
+
+function showMessage(){
+alert("Hello! Welcome to Neelima's Portfolio 🌸");
+}
+
+</script>
+
+</body>
+</html>
